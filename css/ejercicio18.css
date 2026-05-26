@@ -1,0 +1,164 @@
+body {
+    background-color: #12151e;
+    font-family: sans-serif;
+    padding: 20px;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+
+.titulo {
+    color: #FFC400;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.titulo span {
+    color: #ffffff;
+    font-weight: 400;
+}
+
+.pagina {
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 90vh; 
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.cab {
+    display: grid;
+    grid-template-columns: auto auto; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #0d1a33;
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: 2px solid #2d3748;
+}
+
+.logo { 
+    color: #FFC400; 
+    font-weight: bold; 
+    font-size: 1.5rem; 
+}
+.menu { 
+    color: #42C2F1; 
+    font-weight: bold; 
+}
+
+.hero {
+    display: grid;
+    place-items: center;
+    min-height: 250px; 
+    background-color: #162E5B;
+    color: #FFC400;
+    font-size: 2.5rem;
+    font-weight: bold;
+    border-radius: 8px;
+    border: 2px dashed #42C2F1;
+}
+
+.cuerpo {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    gap: 20px;
+}
+
+.post, .lateral {
+    display: grid;
+    place-items: center;
+    background-color: #162E5B;
+    color: #cbd5e1;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 8px;
+    border: 2px solid #2d3748;
+    min-height: 300px;
+}
+
+.pie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    
+    background-color: #0d1a33;
+    padding: 30px;
+    border-radius: 8px;
+    border: 2px solid #2d3748;
+}
+
+.pie > div {
+    display: grid;
+    place-items: center;
+    color: #42C2F1;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .cuerpo {
+        grid-template-columns: 1fr;
+    }
+    
+    .pie {
+        grid-template-columns: 1fr;
+    }
+    
+    .post, .lateral {
+        min-height: 150px;
+    }
+}
+
+.navegacion-ejercicios {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 900px;
+    margin-top: 50px;
+    gap: 15px;
+}
+
+.btn-nav {
+    background-color: transparent;
+    color: #42C2F1;
+    border: 2px solid #42C2F1;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    text-align: center;
+    flex: 1;
+}
+
+.btn-nav:hover {
+    background-color: #42C2F1;
+    color: #12151e;
+    transform: translateY(-2px);
+}
+
+.btn-nav.menu-btn {
+    border-color: #FFC400;
+    color: #FFC400;
+}
+
+.btn-nav.menu-btn:hover {
+    background-color: #FFC400;
+    color: #12151e;
+}
+
+.btn-nav.oculto {
+    visibility: hidden; 
+}
+
+@media (max-width: 600px) {
+    .navegacion-ejercicios {
+        flex-direction: column;
+    }
+    .btn-nav {
+        width: 100%;
+    }
+}
